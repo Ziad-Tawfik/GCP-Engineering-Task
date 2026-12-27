@@ -1,12 +1,12 @@
+import json
+import os
 import unittest
 from contextlib import nullcontext
-import os
-from unittest.mock import Mock, patch
-import json
 from pathlib import Path
+from unittest.mock import Mock, patch
 
-from app.main import create_app
 import install
+from app.main import create_app
 
 
 @patch.dict(os.environ)

@@ -1,17 +1,17 @@
 """Deploy from Google Cloud Shell or a Linux amd64 workstation."""
 import argparse
-from contextlib import contextmanager
 import hashlib
 import json
 import os
-from pathlib import Path
 import platform
 import re
 import shutil
 import subprocess
 import tempfile
-from urllib.request import urlopen
 import uuid
+from contextlib import contextmanager
+from pathlib import Path
+from urllib.request import urlopen
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent

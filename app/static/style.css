@@ -1,21 +1,30 @@
 body {
-  margin: 0;
-  min-height: 100vh;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  background: #f4f8ff;
-  color: #142d52;
-  font-family: system-ui, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    background: #f4f8ff;
+    color: #142d52;
+    font-family: system-ui, sans-serif;
 }
-main { width: min(90vw, 54rem); overflow-wrap: anywhere; }
-h1 { font-size: clamp(2rem, 7vw, 5rem); letter-spacing: -0.04em; }
+
+main {
+    width: min(90vw, 54rem);
+    overflow-wrap: anywhere;
+}
+
+h1 {
+    font-size: clamp(2rem, 7vw, 5rem);
+    letter-spacing: -0.04em;
+}
+
 button {
-  border: 0;
-  border-radius: .5rem;
-  padding: .8rem 1.5rem;
-  background: #174ea6;
-  color: white;
-  font: inherit;
-  cursor: pointer;
+    border: 0;
+    border-radius: .5rem;
+    padding: .8rem 1.5rem;
+    background: #174ea6;
+    color: white;
+    font: inherit;
+    cursor: pointer;
 }
