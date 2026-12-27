@@ -1,0 +1,10 @@
+.idea/
+.deps/
+.venv/
+__pycache__/
+.terraform/
+*.tfstate*
+*.tfvars*
+*.tfplan
+dist/
+.env
